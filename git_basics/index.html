@@ -3,14 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Header Example</title>
+    <title>Card Example</title>
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <h1>CSE 474.4 Level 1</h1>
-    <h2>Header Level 2</h2>
-    <h3>Header Level 3</h3>
-    <h4>Header Level 4</h4>
-    <h5>Header Level 5</h5>
-    <h6>Header Level 6</h6>
+    <div class="cards">
+        <article class="card">
+            <div class="card__image"></div>
+            <div class="card__body">
+                <h2 class="card__title">Card One</h2>
+                <p class="card__text">A simple flex card layout that adapts to different screen sizes and stays evenly spaced.</p>
+                <div class="card__footer">
+                    <span>Updated 1 hour ago</span>
+                    <a class="card__link" href="#">Learn more</a>
+                </div>
+            </div>
+        </article>
+        <article class="card">
+            <div class="card__image"></div>
+            <div class="card__body">
+                <h2 class="card__title">Card Two</h2>
+                <p class="card__text">Flexbox makes it easy to create responsive card grids that wrap naturally and align cleanly.</p>
+                <div class="card__footer">
+                    <span>Updated today</span>
+                    <a class="card__link" href="#">Learn more</a>
+                </div>
+            </div>
+        </article>
+    </div>
 </body>
 </html>
